@@ -6,7 +6,7 @@
 
 ## 学习语言
 
-[awesome-lua](https://github.com/AboutLua/awesome-lua) · [Lua-Source-Internal](https://github.com/AboutLua/Lua-Source-Internal) · [lua53doc](https://github.com/AboutLua/lua53doc) · [LuaQuickStartGuide](https://github.com/AboutLua/LuaQuickStartGuide) · [luajit2](https://github.com/AboutLua/luajit2)
+[awesome-lua](https://github.com/AboutLua/awesome-lua) · [Lua-Source-Internal](https://github.com/AboutLua/Lua-Source-Internal) · [lua53doc](https://github.com/AboutLua/lua53doc) · [LuaQuickStartGuide](https://github.com/AboutLua/LuaQuickStartGuide) · [luajit2](https://github.com/AboutLua/luajit2) · [Game-Challenge/luago-book](https://github.com/Game-Challenge/luago-book)
 
 ## 宿主语言绑定
 
@@ -22,7 +22,7 @@
 
 ## 调试和分析
 
-[LuaProfilingTools](https://github.com/AboutLua/LuaProfilingTools) · [luaprofiler](https://github.com/AboutLua/luaprofiler) · [IntelliJ-EmmyLua](https://github.com/AboutLua/IntelliJ-EmmyLua) · [ZeroBraneStudio](https://github.com/AboutLua/ZeroBraneStudio)
+[LuaProfilingTools](https://github.com/AboutLua/LuaProfilingTools) · [luaprofiler](https://github.com/AboutLua/luaprofiler) · [IntelliJ-EmmyLua](https://github.com/AboutLua/IntelliJ-EmmyLua) · [ZeroBraneStudio](https://github.com/AboutLua/ZeroBraneStudio) · [checklua（Lua 语法检查）](https://github.com/AboutLua/checklua)
 
 ## 游戏逻辑
 
