@@ -37,3 +37,7 @@
 ## 相关专题
 
 [Unity 总目录与通用组件](https://github.com/AboutUnity) · [开发工具与学习索引](https://github.com/fucktodo)
+
+## 网络通信专题
+
+[通用网络协议与通信框架](https://github.com/AboutNetworking) · [lua-kcp](https://github.com/AboutNetworking/lua-kcp)
