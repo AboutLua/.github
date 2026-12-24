@@ -10,6 +10,8 @@
 
 ## 宿主语言绑定
 
+- [tolua](https://github.com/AboutLua/tolua) 提供 Unity 与 Lua 绑定，[扩展分支](https://github.com/AboutLua/tolua/tree/variants/newbiegamecoder)包含枚举和值类型处理。
+
 [Lua-CSharp](https://github.com/AboutLua/Lua-CSharp) · [NLua](https://github.com/AboutLua/NLua) · [UniLua](https://github.com/AboutLua/UniLua) · [luaj](https://github.com/AboutLua/luaj) · [build_xlua_with_libs](https://github.com/AboutLua/build_xlua_with_libs)
 
 ## 处理数据
