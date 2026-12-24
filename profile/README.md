@@ -32,7 +32,7 @@
 
 ## 相关方向
 
-[C# 与 .NET](https://github.com/AbooutCSharp) · [C 语言与底层组件](https://github.com/AboutCPersonal) · [游戏引擎与跨引擎开发](https://github.com/AboutGame)
+[C# 与 .NET](https://github.com/AbooutCSharp) · [C 语言与底层组件](https://github.com/AboutCLang) · [游戏引擎与跨引擎开发](https://github.com/AboutGame)
 
 ## 相关专题
 
