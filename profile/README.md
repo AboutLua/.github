@@ -26,7 +26,7 @@
 
 ## 调试和分析
 
-[LuaProfilingTools](https://github.com/AboutLua/LuaProfilingTools) · [luaprofiler](https://github.com/AboutLua/luaprofiler) · [IntelliJ-EmmyLua](https://github.com/AboutLua/IntelliJ-EmmyLua) · [ZeroBraneStudio](https://github.com/AboutLua/ZeroBraneStudio) · [checklua（Lua 语法检查）](https://github.com/AboutLua/checklua)
+[LuaProfilingTools](https://github.com/AboutLua/LuaProfilingTools) · [luaprofiler](https://github.com/AboutLua/luaprofiler) · [IntelliJ-EmmyLua](https://github.com/AboutLua/IntelliJ-EmmyLua)（[上游主线](https://github.com/AboutLua/IntelliJ-EmmyLua/tree/master) · [调试器变量查询扩展](https://github.com/AboutLua/IntelliJ-EmmyLua/tree/feat/external_queryvariable)） · [ZeroBraneStudio](https://github.com/AboutLua/ZeroBraneStudio) · [checklua（Lua 语法检查）](https://github.com/AboutLua/checklua)
 
 ## 游戏逻辑
 
